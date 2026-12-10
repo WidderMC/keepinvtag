@@ -1,0 +1,13 @@
+{
+    "name": "Select Keepinventory",
+    "id": "selkeepinv",
+    "pack": {
+           "pack_format": 90,
+           "description": "Select Keepinventory",
+           "min_format": 90,
+           "max_format": 129.0
+       },
+    "authors": [
+        "Widder"
+    ]
+}
