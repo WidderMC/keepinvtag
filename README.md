@@ -37,6 +37,3 @@ Keep XP (for everyone)
 /scoreboard players set xp keepinvtag 0
 ```
 
-### Thanks
-![Downloads](https://img.shields.io/modrinth/dt/H6C4FO5K?logo=modrinth)
-![Folower](https://img.shields.io/modrinth/followers/H6C4FO5K?)
